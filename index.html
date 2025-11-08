@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NEXOR — Hello</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <img src="logo.svg" alt="NEXOR" class="logo" />
+    <h1 id="title">NEXOR — Say "Hey Nexor"</h1>
+
+    <div class="controls">
+      <button id="startBtn">Start Listening</button>
+      <button id="stopBtn" disabled>Stop</button>
+      <label>
+        Wake word:
+        <input id="wakeWord" value="hey nexor" />
+      </label>
+    </div>
+
+    <div class="output">
+      <h3>Transcript</h3>
+      <div id="transcript" class="box">—</div>
+
+      <h3>Assistant Response</h3>
+      <div id="response" class="box">—</div>
+    </div>
+
+    <small>Access code: NX501 (demo — shown locally)</small>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
